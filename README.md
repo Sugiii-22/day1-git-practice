@@ -8,3 +8,7 @@ This repository is created to practise Git fundamentals day 1 task
 - Checking repository status
 - Staging files
 - Committing changes
+
+## Branch Practice
+
+This section was added while working on the feature-branch.
